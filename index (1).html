@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="Logesh S — Computer Science Engineer interested in AI, Machine Learning and Generative AI.">
+  <title>Logesh S | AI & Software Developer</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{font-family:'DM Sans',sans-serif;color:#17191d;background:#f7f8fa;--ink:#17191d;--muted:#747983;--line:#e4e6e9;--accent:#5d68d8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0}a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding-left:28px;padding-right:28px}
+    .topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#f7f8fa;position:sticky;top:0;z-index:10;padding:0 max(28px,calc((100vw - 1160px)/2))}
+    .brand{display:flex;align-items:center;gap:10px;font:800 17px Manrope,sans-serif}.mark{width:34px;height:34px;background:#191b20;color:#fff;border-radius:10px;display:grid;place-items:center;font-size:11px}.dot{color:var(--accent)}
+    nav{display:flex;align-items:center;gap:25px;font-size:12px;color:#555b64}nav a:hover{color:var(--accent)}.nav-cta{background:#191b20;color:white;padding:11px 15px;border-radius:7px}.menu{display:none;border:0;background:none;font-size:24px}
+    .hero{min-height:620px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;position:relative;padding-top:55px;padding-bottom:95px}.eyebrow,.kicker,.tiny{font-size:10px;font-weight:700;letter-spacing:1.7px;color:#858a93}.eyebrow{display:flex;gap:9px;align-items:center}.green-dot{width:7px;height:7px;border-radius:50%;background:#55a985;display:inline-block;box-shadow:0 0 0 4px #55a98520}
+    h1,h2,h3,p{margin-top:0}.hero h1{font:800 clamp(48px,6vw,76px)/1.08 Manrope;letter-spacing:-4.5px;margin:24px 0}.accent{color:var(--accent)}.lead{font-size:18px;line-height:1.65;color:#444a53;max-width:560px}.sub{font-size:14px;line-height:1.8;color:#858a92;max-width:470px}.actions{display:flex;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 18px;border-radius:7px;font-size:12px;font-weight:600}.dark{background:#191b20;color:white}.light{border:1px solid #dfe1e5}.meta{display:flex;gap:15px;align-items:center;margin-top:42px;color:#858a92;font-size:11px}.visual{height:400px;display:grid;place-items:center;position:relative}.orbit{position:absolute;border:1px solid #e2e4eb;border-radius:50%;width:360px;height:280px;transform:rotate(-25deg)}.orbit.two{width:290px;height:380px;transform:rotate(48deg)}.monogram{width:215px;height:215px;background:linear-gradient(145deg,#fff,#eceef5);border:1px solid white;box-shadow:0 25px 70px #252b4514;border-radius:38px;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-7deg);z-index:1}.monogram b{font:800 74px Manrope;letter-spacing:-8px}.monogram small{font-size:8px;letter-spacing:2px;color:#9297a2;margin-top:9px}.float{position:absolute;background:white;border:1px solid #eaebef;border-radius:9px;padding:12px 15px;font-size:11px;font-weight:600;box-shadow:0 12px 30px #252b450d;z-index:2}.f1{top:55px;right:5px}.f2{bottom:55px;left:0}.caption{position:absolute;bottom:0;right:15px;font-size:9px;letter-spacing:1.4px;color:#9a9ea7}.scroll{position:absolute;bottom:28px;left:28px;font-size:9px;letter-spacing:1.5px;color:#9297a0}
+    section.block{padding-top:95px;padding-bottom:95px}.kicker{margin-bottom:32px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:70px}.heading{font:800 clamp(34px,4.2vw,50px)/1.17 Manrope;letter-spacing:-2.6px;margin:0}.muted{color:#a0a4ad}.about-copy{max-width:520px}.large{font:600 19px/1.55 Manrope;letter-spacing:-.4px}.body-copy{font-size:13px;line-height:1.9;color:#747983}.tags,.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tags span,.pills span{font-size:10px;color:#666c76;border:1px solid #e1e3e7;border-radius:5px;padding:8px 10px}
+    .shade{background:#f0f1f4}.heading-row{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:35px}.heading-row p{font-size:12px;line-height:1.7;color:#858a93;max-width:280px;margin:0}.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.skill{background:#fafbfc;border:1px solid #e6e8ec;border-radius:10px;padding:22px;min-height:205px}.skill .num{color:#a2a6ae;font-size:10px}.skill h3{font:700 16px Manrope;margin:28px 0 16px}.pills{margin:0;gap:7px}.pills span{background:#f0f1f4;border:0;padding:7px 9px}
+    .project{display:grid;grid-template-columns:.9fr 1.1fr;border:1px solid #e3e5e9;border-radius:12px;overflow:hidden;background:white}.project-art{min-height:410px;background:#e9ebf2;display:grid;place-items:center;position:relative;overflow:hidden}.project-art:before,.project-art:after{content:"";position:absolute;width:410px;height:410px;border:1px solid #d7dae5;border-radius:50%}.project-art:after{width:310px;height:310px}.chip{position:absolute;top:22px;left:22px;background:white;border-radius:5px;padding:9px 11px;font-size:9px;letter-spacing:1px;z-index:1}.route{width:280px;height:220px;position:relative;z-index:1}.line{position:absolute;left:30px;right:30px;top:105px;height:2px;background:#a8aedc;transform:rotate(-16deg)}.node{position:absolute;top:98px;width:14px;height:14px;background:var(--accent);border:4px solid white;border-radius:50%;z-index:1}.na{left:18px}.nb{right:18px}.center{position:absolute;top:75px;left:102px;width:76px;height:76px;border-radius:22px;background:white;box-shadow:0 10px 25px #333a6814;display:grid;place-items:center;font:800 18px Manrope;color:var(--accent)}.city{position:absolute;top:130px;font-size:8px;letter-spacing:1px;color:#777d89}.ca{left:0}.cb{right:0}.art-foot{position:absolute;bottom:22px;left:22px;font-size:8px;letter-spacing:1.5px;color:#8a8f9a}.project-copy{padding:40px}.project-copy h3{font:800 26px/1.28 Manrope;letter-spacing:-1px;margin:17px 0}.project-copy p{font-size:12px;line-height:1.8;color:#777d86}.features{display:grid;gap:10px;margin:22px 0}.features div{font-size:11px;line-height:1.6;color:#555b65}.features b{color:var(--accent);margin-right:7px}.status{font-size:10px;color:#777d86;margin-top:20px}
+    .timeline{display:grid;grid-template-columns:50px 1fr;max-width:850px;border-top:1px solid #dfe1e5;padding-top:28px}.brief-icon{width:40px;height:40px;background:white;border-radius:10px;display:grid;place-items:center;color:var(--accent)}.timeline-top{display:flex;justify-content:space-between;gap:20px}.timeline h3{font:700 18px Manrope;margin:0 0 5px}.org{font-size:12px;color:var(--accent)}.date{font-size:10px;color:#969ba4}.timeline p{font-size:12px;line-height:1.8;color:#7b8089;max-width:650px}.edu-card{margin-top:30px;background:white;border:1px solid #e6e8ec;border-radius:9px;padding:20px;max-width:440px}.edu-card h3{font:700 13px/1.5 Manrope;margin:0 0 7px}.edu-card p,.edu-card span{font-size:10px;color:#838892;margin:0;line-height:1.7}.cert-title{font:700 14px Manrope;margin:0 0 15px}.cert-row{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;padding:15px 0;border-top:1px solid var(--line)}.cert-row .n{font-size:9px;color:var(--accent)}.cert-row strong{font:600 12px Manrope}.cert-row p,.cert-row small{font-size:10px;color:#858a93;margin:5px 0 0}
+    .contact{background:#1c1e24;color:white}.contact .kicker{color:#9297a2}.contact-grid{display:grid;grid-template-columns:1fr .8fr;gap:70px;padding-bottom:80px}.contact h2{font:800 clamp(43px,6vw,66px)/1.1 Manrope;letter-spacing:-3px;margin-bottom:20px}.contact h2 span{color:#858b9d}.contact p{font-size:13px;line-height:1.8;color:#a7abb4;max-width:420px}.links{display:flex;flex-direction:column;justify-content:center}.links a{display:flex;align-items:center;gap:12px;padding:17px 0;border-bottom:1px solid #393c44;color:#d9dbe0;font-size:12px}.links a span{margin-left:auto;color:#858b9d}.footer{border-top:1px solid #393c44;min-height:80px;display:flex;align-items:center;justify-content:space-between;color:#858a94;font-size:10px}.footer .mark{background:white;color:#1c1e24}
+    @media(max-width:850px){nav{gap:13px}.skills{grid-template-columns:repeat(2,1fr)}.grid2{gap:35px}.project-copy{padding:30px}}
+    @media(max-width:650px){.topbar{height:68px;padding:0 20px}.menu{display:block;color:#17191d}nav{display:none;position:absolute;top:67px;left:0;right:0;background:#f7f8fa;border-bottom:1px solid var(--line);padding:14px 22px 20px;flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:12px 0}.nav-cta{text-align:center;margin-top:8px}.wrap{padding-left:21px;padding-right:21px}.hero{display:flex;flex-direction:column;align-items:stretch;padding-top:60px;padding-bottom:85px;min-height:0}.hero h1{font-size:49px;letter-spacing:-3.5px}.lead{font-size:16px}.visual{height:310px;transform:scale(.85);transform-origin:center}.scroll{left:21px}.block{padding-top:72px!important;padding-bottom:72px!important}.grid2,.contact-grid{grid-template-columns:1fr;gap:28px}.heading{font-size:38px}.heading-row{display:block}.heading-row p{margin-top:12px}.skills{gap:9px}.skill{padding:16px;min-height:195px}.skill h3{font-size:14px;margin-top:22px}.project{grid-template-columns:1fr}.project-art{min-height:290px}.project-copy{padding:26px 21px}.project-copy h3{font-size:23px}.timeline-top{display:block}.date{display:block;margin-top:10px}.cert-row{grid-template-columns:25px 1fr}.cert-row small{grid-column:2}.contact-grid{padding-bottom:60px}.contact h2{font-size:48px}.footer{flex-wrap:wrap;gap:14px;padding:20px 0}.footer>span{order:3;width:100%}}
+    @media(max-width:370px){.hero h1{font-size:43px}.skills{grid-template-columns:1fr}.skill{min-height:0}.actions{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="mark">LS</span><span>Logesh S<span class="dot">.</span></span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button>
+  <nav id="nav">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact" class="nav-cta">Let's talk ↗</a>
+  </nav>
+</header>
+<main>
+  <section class="hero wrap" id="home">
+    <div>
+      <div class="eyebrow"><i class="green-dot"></i> OPEN TO LEARNING & OPPORTUNITIES</div>
+      <h1>Building ideas<br>with <span class="accent">intelligence.</span></h1>
+      <p class="lead">Hi, I'm <strong>Logesh S</strong> — a Computer Science and Engineering graduate interested in AI, Machine Learning and Generative AI.</p>
+      <p class="sub">I enjoy learning emerging technologies and turning ideas into practical applications.</p>
+      <div class="actions"><a class="btn dark" href="#projects">Explore my work ↗</a><a class="btn light" href="#contact">Get in touch ✉</a></div>
+      <div class="meta">⌖ India <span>·</span> Computer Science & Engineering</div>
+    </div>
+    <div class="visual" aria-label="Logesh S monogram illustration"><div class="orbit"></div><div class="orbit two"></div><div class="monogram"><b>LS</b><small>LEARN · BUILD · GROW</small></div><div class="float f1">✧ &nbsp; AI & ML</div><div class="float f2">⌘ &nbsp; Developer mindset</div><div class="caption">CURIOSITY → CODE → IMPACT</div></div>
+    <a class="scroll" href="#about">SCROLL TO EXPLORE ↓</a>
+  </section>
+
+  <section class="block wrap" id="about">
+    <div class="kicker">01 / ABOUT</div>
+    <div class="grid2"><h2 class="heading">Curious by nature.<br><span class="muted">Driven to create.</span></h2><div class="about-copy"><p class="large">I'm a Computer Science and Engineering graduate building my foundation across software development, AI and intelligent systems.</p><p class="body-copy">Currently, I am an intern at <strong>Infosys</strong>, where I continue to strengthen my technical knowledge and professional skills. I enjoy exploring how AI can solve real-world problems and creating applications that are useful, clear and reliable.</p><div class="tags"><span>Continuous learner</span><span>Problem solver</span><span>Technology enthusiast</span></div></div></div>
+  </section>
+
+  <section class="block shade" id="skills"><div class="wrap">
+    <div class="kicker">02 / TOOLKIT</div><div class="heading-row"><h2 class="heading">Skills & <span class="muted">interests.</span></h2><p>A growing toolkit for building practical technology solutions.</p></div>
+    <div class="skills">
+      <article class="skill"><span class="num">01</span><h3>Programming</h3><div class="pills"><span>Python</span><span>SQL</span></div></article>
+      <article class="skill"><span class="num">02</span><h3>AI & Intelligence</h3><div class="pills"><span>Artificial Intelligence</span><span>Machine Learning</span><span>Deep Learning</span><span>Generative AI</span><span>LLMs</span></div></article>
+      <article class="skill"><span class="num">03</span><h3>Web & Backend</h3><div class="pills"><span>React</span><span>FastAPI</span></div></article>
+      <article class="skill"><span class="num">04</span><h3>Data</h3><div class="pills"><span>SQL</span><span>Database Management</span></div></article>
+    </div>
+  </div></section>
+
+  <section class="block wrap" id="projects">
+    <div class="kicker">03 / SELECTED WORK</div><div class="heading-row"><h2 class="heading">Projects with <span class="muted">purpose.</span></h2><p>Applying engineering and AI concepts to real-world problem spaces.</p></div>
+    <article class="project"><div class="project-art"><div class="chip">✧ &nbsp; FEATURED PROJECT</div><div class="route"><div class="line"></div><div class="node na"></div><div class="node nb"></div><div class="center">AMFO</div><span class="city ca">CHENNAI</span><span class="city cb">ROTTERDAM</span></div><div class="art-foot">AGENTIC AI · MARITIME LOGISTICS</div></div>
+      <div class="project-copy"><div class="tiny">PROJECT / 001</div><h3>Agentic AI for Maritime Freight Pricing & Route Optimization</h3><p>An AI-powered maritime freight platform designed to support route analysis, pricing calculations and quotation generation through a coordinated agent-based workflow.</p>
+        <div class="features"><div><b>●</b> Route Agent — evaluates route information and route scores.</div><div><b>●</b> Price Agent — calculates freight costs and pricing components.</div><div><b>●</b> Margin Agent — calculates selling price and profit using target margin.</div><div><b>●</b> Quotation Service — combines outputs to generate a quotation.</div></div>
+        <div class="pills"><span>Python</span><span>FastAPI</span><span>React</span><span>Multi-agent workflow</span></div><div class="status"><i class="green-dot"></i> &nbsp; In development</div>
+      </div>
+    </article>
+  </section>
+
+  <section class="block shade" id="experience"><div class="wrap"><div class="kicker">04 / EXPERIENCE</div><div class="heading-row"><h2 class="heading">Learning through <span class="muted">experience.</span></h2></div>
+    <div class="timeline"><div class="brief-icon">▣</div><div><div class="timeline-top"><div><h3>Intern</h3><div class="org">Infosys</div></div><div class="date">November 2026 – Present</div></div><p>Developing technical knowledge, strengthening problem-solving abilities and gaining professional experience in a technology-focused environment.</p></div></div>
+  </div></section>
+
+  <section class="block wrap" id="education"><div class="kicker">05 / EDUCATION & LEARNING</div><div class="grid2">
+    <div><h2 class="heading">Foundation for<br><span class="muted">what's next.</span></h2><div class="edu-card"><h3>B.E. / B.Tech — Computer Science & Engineering</h3><p>Undergraduate degree</p><span>Computer Science & Engineering</span></div></div>
+    <div><h3 class="cert-title">Certifications & learning</h3>
+      <div class="cert-row"><span class="n">01</span><div><strong>Cloud Computing</strong><p>NPTEL</p></div><small>Course completed</small></div>
+      <div class="cert-row"><span class="n">02</span><div><strong>R Programming</strong><p>IIT Bombay Spoken Tutorial</p></div><small>Course completed</small></div>
+      <div class="cert-row"><span class="n">03</span><div><strong>UI Design Collaboration</strong><p>NPTEL</p></div><small>Participated</small></div>
+      <div class="cert-row"><span class="n">04</span><div><strong>AI/ML Workshop</strong><p>Edu Skills Tech Camp</p></div><small>Participated</small></div>
+    </div>
+  </div></section>
+
+  <section class="block contact" id="contact"><div class="wrap"><div class="kicker">06 / CONTACT</div><div class="contact-grid"><div><h2>Have an idea?<br><span>Let's connect.</span></h2><p>I'm always happy to connect with people, learn from new perspectives and explore opportunities in technology.</p></div><div class="links">
+    <a href="mailto:your.email@example.com">✉ &nbsp; your.email@example.com <span>↗</span></a>
+    <a href="https://www.linkedin.com/" target="_blank" rel="noopener">in &nbsp; LinkedIn profile <span>↗</span></a>
+    <a href="https://github.com/" target="_blank" rel="noopener">⌘ &nbsp; GitHub profile <span>↗</span></a>
+  </div></div><footer class="footer"><a class="brand" href="#home"><span class="mark">LS</span><span>Logesh S<span class="dot">.</span></span></a><span>Designed & built with curiosity.</span><a href="#home">BACK TO TOP ↑</a></footer></div></section>
+</main>
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', () => nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => nav.classList.remove('open')));
+</script>
+</body>
+</html>
